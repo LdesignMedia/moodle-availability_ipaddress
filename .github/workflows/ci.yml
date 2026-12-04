@@ -7,8 +7,8 @@ jobs:
   test:
     uses: catalyst/catalyst-moodle-workflows/.github/workflows/ci.yml@main
     secrets:
-      # Required if you plan to publish (uncomment the below)
-      moodle_org_token: ${{ secrets.MOODLE_ORG_TOKEN }}
+      # Needed to publish releases to the Moodle Marketplace (organisation secret).
+      MOODLE_MARKETPLACE_TOKEN: ${{ secrets.MOODLE_MARKETPLACE_TOKEN }}
     with:
       # Grunt fails due to CSS styling, when needing an !important statement.
       disable_grunt: false
