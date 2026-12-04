@@ -1,0 +1,36 @@
+{
+    "name": "ldesignmedia/moodle-availability_ipaddress",
+    "description": "Moodle availability condition that restricts access to activities and sections by IP address, subnet or IP range.",
+    "type": "moodle-availability",
+    "license": "GPL-3.0-or-later",
+    "keywords": [
+        "moodle",
+        "moodle-plugin",
+        "availability-condition",
+        "ip-address",
+        "ip-restriction"
+    ],
+    "homepage": "https://marketplace.moodle.com/plugins/availability_ipaddress",
+    "authors": [
+        {
+            "name": "Luuk Verhoeven",
+            "homepage": "https://ldesignmedia.nl",
+            "role": "Developer"
+        },
+        {
+            "name": "Vincent Cornelis",
+            "homepage": "https://ldesignmedia.nl",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/LdesignMedia/moodle-availability_ipaddress/issues",
+        "source": "https://github.com/LdesignMedia/moodle-availability_ipaddress",
+        "security": "https://github.com/LdesignMedia/moodle-availability_ipaddress/blob/main/SECURITY.md"
+    },
+    "require": {
+        "php": ">=7.3",
+        "moodle/moodle": ">=4.0 <5.4",
+        "moodle/composer-installer": "^1.2"
+    }
+}
