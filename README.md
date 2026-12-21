@@ -44,7 +44,15 @@ activity, making it accessible only to users from specified IP addresses.
 
 ### Installation with Composer (Moodle 5.2+)
 
-On a Moodle site managed with Composer, add the plugin to the site's `composer.json`:
+The plugin is published in the [CAMP registry](https://camp-registry.org/install.html), a Composer repository for Moodle plugins.
+On a Moodle site managed with Composer, add the registry once, from the folder that holds the site's `composer.json`:
+
+```bash
+composer config repositories.camp composer https://camp-registry.org
+composer config allow-plugins.moodle/composer-installer true
+```
+
+Then install the plugin:
 
 ```bash
 composer require ldesignmedia/moodle-availability_ipaddress
