@@ -1,5 +1,8 @@
 # Changelog
 
+## 5.3.3 (2026122100)
+- Added `composer.json` so the plugin can be installed with Composer on Moodle 5.2+ https://github.com/LdesignMedia/moodle-availability_ipaddress/issues/23 | Thanks @famfop
+
 ## 5.3.2 (2026101500)
 - Fixed IP address validation being too permissive https://github.com/LdesignMedia/moodle-availability_ipaddress/issues/2
   - Invalid entries like `2001:db8::1garbage` or `192.168.1.0/24garbage` are no longer accepted. Moodle silently ignored them, so a "must not" restriction could let blocked users in.

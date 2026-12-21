@@ -42,6 +42,18 @@ activity, making it accessible only to users from specified IP addresses.
 3.  Go to Site Administrator > Notification
 4.  Install the plugin
 
+### Installation with Composer (Moodle 5.2+)
+
+On a Moodle site managed with Composer, add the plugin to the site's `composer.json`:
+
+```bash
+composer require ldesignmedia/moodle-availability_ipaddress
+```
+
+Composer places the plugin in the right folder through `moodle/composer-installer`. Afterwards, log in as administrator
+and go to Site Administrator > Notification to finish the installation.
+See [Composer support for plugins](https://moodledev.io/docs/5.2/guides/composer) for how to set up a Composer-managed site.
+
 ## Usage
 
 1. Add or edit an activity in a Moodle course.
