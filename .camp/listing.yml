@@ -1,0 +1,17 @@
+name: IP address
+summary: Restrict Moodle activity access to specific IP addresses or subnets.
+description: |
+  Teachers can limit an activity to a campus network, computer lab or other
+  location with a known IP range. In the activity's **Restrict access**
+  settings, choose **IP address** and enter one address or a comma-separated
+  list of addresses and subnets.
+
+  The form validates entries as you type. For example, use `192.168.1.0/24`
+  to allow a whole subnet.
+labels:
+  - fully-free
+category: Availability restrictions
+links:
+  docs: https://github.com/LdesignMedia/moodle-availability_ipaddress#readme
+  issues: https://github.com/LdesignMedia/moodle-availability_ipaddress/issues
+  changelog: https://github.com/LdesignMedia/moodle-availability_ipaddress/blob/main/CHANGELOG.md
